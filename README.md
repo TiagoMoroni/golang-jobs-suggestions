@@ -1,6 +1,6 @@
 # Golang Jobs Suggestions 🚀
 
-**Golang Jobs Suggestions** is a high-performance Go application designed to deliver daily, personalized job opportunities directly to users’ inboxes. Leveraging modern architecture principles, this project combines real-time API integration, caching, and asynchronous processing to ensure scalability and reliability.
+**Golang Jobs Suggestions** is a Go application designed to deliver daily, personalized job opportunities directly to users’ inboxes. Leveraging modern architecture principles, this project combines real-time API integration, caching, and asynchronous processing to ensure scalability and reliability.
 
 ## Key Features ✨
 
